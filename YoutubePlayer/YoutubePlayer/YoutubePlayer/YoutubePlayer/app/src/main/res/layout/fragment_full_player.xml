@@ -1,0 +1,84 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center_horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <!-- Thumbnail -->
+    <ImageView
+        android:id="@+id/full_thumb"
+        android:layout_width="300dp"
+        android:layout_height="300dp"
+        android:scaleType="centerCrop"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Song title -->
+    <TextView
+        android:id="@+id/full_title"
+        android:text="Song Title"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/white"/>
+
+    <!-- Channel name -->
+    <TextView
+        android:id="@+id/full_channel"
+        android:text="Channel"
+        android:textSize="14sp"
+        android:textColor="@color/white"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Controls -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/full_prev"
+            android:src="@drawable/ic_skip_previous"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_margin="12dp" />
+
+        <ImageView
+            android:id="@+id/full_play_pause"
+            android:src="@drawable/ic_play"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:layout_margin="12dp" />
+
+        <ImageView
+            android:id="@+id/full_next"
+            android:src="@drawable/ic_skip_next"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_margin="12dp" />
+    </LinearLayout>
+
+    <!-- Progress bar -->
+    <SeekBar
+        android:id="@+id/full_seekbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Options menu -->
+    <ImageView
+        android:id="@+id/full_menu"
+        android:src="@drawable/ic_more_vert"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:layout_gravity="end"
+        android:layout_marginTop="8dp" />
+</LinearLayout>

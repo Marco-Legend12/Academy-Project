@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#1A1F2C</color>
+    <color name="black">#FF000000</color>
+    <color name="border">#353F4F</color>
+    <color name="bottom_nav_item_color">#1A1C2B</color>
+    <color name="card_background">#252E3E</color>
+    <color name="foreground">#F5F5F5</color>
+    <color name="green">#10B981</color>
+    <color name="muted_foreground">#A0A0A0</color>
+    <color name="primary">#9b87f5</color>
+    <color name="primary_variant">#7E69AB</color>
+    <color name="red">#F87171</color>
+    <color name="secondary">#1A1F2C</color>
+    <color name="secondary_variant">#D6BCFA</color>
+    <color name="secondary_variant2">#394156</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">MusiCafe</string>
+    <style name="Base.Theme.YoutubePlayer" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        
+    </style>
+    <style name="Theme.YoutubePlayer" parent="Base.Theme.YoutubePlayer"/>
+</resources>
